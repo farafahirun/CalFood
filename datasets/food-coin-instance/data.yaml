@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 20
+names: ['apple', 'banana', 'bread', 'bun', 'coin', 'doughnut', 'egg', 'fired_dough_twist', 'grape', 'lemon', 'litchi', 'mango', 'mooncake', 'orange', 'peach', 'pear', 'plum', 'qiwi', 'sachima', 'tomato']
+
+roboflow:
+  workspace: shayd
+  project: food-coin-instance
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/shayd/food-coin-instance/dataset/1
